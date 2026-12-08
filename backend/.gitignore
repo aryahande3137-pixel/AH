@@ -1,0 +1,49 @@
+ # =================================
+# ROYAL CATERING PROJECT
+# =================================
+
+# Node.js and React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+
+# Java Spring Boot
+backend/target/
+target/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Database configuration and passwords
+backend/src/main/resources/application.properties
+
+# Admin credentials
+backend/src/main/java/Backend/AdminDataInitializer.java
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# IDE files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
